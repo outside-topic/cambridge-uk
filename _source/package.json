@@ -1,0 +1,6 @@
+{
+  "name": "cambridgeacademy-site-source",
+  "version": "1.0.0",
+  "description": "Generator for the cambridgeacademy.uk static site. Edit content.js, then run: node build.js",
+  "scripts": { "build": "node build.js" }
+}

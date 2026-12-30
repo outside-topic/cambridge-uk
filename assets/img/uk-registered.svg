@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <defs>
+    <linearGradient id="ub" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1533"/><stop offset="1" stop-color="#1D3A9E"/></linearGradient>
+    <clipPath id="circ"><circle cx="92" cy="110" r="58"/></clipPath>
+    
+  <clipPath id="bs"><path d="M0,0 v30 h60 v-30 z"/></clipPath>
+  <clipPath id="bt"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath>
+  <g id="ujg" clip-path="url(#bs)">
+    <path d="M0,0 v30 h60 v-30 z" fill="#012169"/>
+    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/>
+    <path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#bt)" stroke="#C8102E" stroke-width="4"/>
+    <path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/>
+    <path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/>
+  </g>
+  </defs>
+  <rect x="4" y="4" width="352" height="212" rx="26" fill="url(#ub)"/>
+  <rect x="14" y="14" width="332" height="192" rx="18" fill="none" stroke="#FFC233" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <g clip-path="url(#circ)"><g transform="translate(-28,50) scale(4)"><use href="#ujg"/></g></g>
+  <circle cx="92" cy="110" r="58" fill="none" stroke="#fff" stroke-width="5"/>
+  <text x="172" y="88" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#FFC233">REGISTERED IN THE</text>
+  <text x="172" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#fff">United</text>
+  <text x="172" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-weight="700" fill="#fff">Kingdom</text>
+  <text x="172" y="176" font-family="Arial, Helvetica, sans-serif" font-size="11.5" fill="#C9D6F5">Professional Body · CAP-UK</text>
+</svg>
